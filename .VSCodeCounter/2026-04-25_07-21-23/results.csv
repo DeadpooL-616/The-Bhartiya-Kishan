@@ -1,0 +1,23 @@
+"filename", "language", "JavaScript", "PostCSS", "JSON", "HTML", "JavaScript JSX", "comment", "blank", "total"
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\dist\assets\index-C2C837Fh.css", "PostCSS", 0, 1, 0, 0, 0, 0, 1, 2
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\dist\assets\index-T1NUAFQb.js", "JavaScript", 68, 0, 0, 0, 0, 0, 2, 70
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\dist\index.html", "HTML", 0, 0, 0, 23, 0, 0, 1, 24
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\index.html", "HTML", 0, 0, 0, 22, 0, 0, 1, 23
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\package-lock.json", "JSON", 0, 0, 1826, 0, 0, 0, 1, 1827
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\package.json", "JSON", 0, 0, 22, 0, 0, 0, 1, 23
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\App.jsx", "JavaScript JSX", 0, 0, 0, 0, 12, 0, 2, 14
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\app\store.js", "JavaScript", 7, 0, 0, 0, 0, 0, 2, 9
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\components\Header.jsx", "JavaScript JSX", 0, 0, 0, 0, 43, 0, 7, 50
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\components\Layout.jsx", "JavaScript JSX", 0, 0, 0, 0, 19, 0, 3, 22
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\components\ProductCard.jsx", "JavaScript JSX", 0, 0, 0, 0, 39, 0, 7, 46
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\components\cart\CartDrawer.jsx", "JavaScript JSX", 0, 0, 0, 0, 76, 0, 6, 82
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\data\products.js", "JavaScript", 147, 0, 0, 0, 0, 0, 4, 151
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\features\cart\cartSlice.js", "JavaScript", 85, 0, 0, 0, 0, 0, 13, 98
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\main.jsx", "JavaScript JSX", 0, 0, 0, 0, 30, 0, 3, 33
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\pages\CheckoutPage.jsx", "JavaScript JSX", 0, 0, 0, 0, 78, 0, 7, 85
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\pages\HomePage.jsx", "JavaScript JSX", 0, 0, 0, 0, 100, 0, 11, 111
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\pages\MarketplacePage.jsx", "JavaScript JSX", 0, 0, 0, 0, 96, 0, 11, 107
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\pages\ProducersPage.jsx", "JavaScript JSX", 0, 0, 0, 0, 57, 0, 7, 64
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\src\styles.css", "PostCSS", 0, 777, 0, 0, 0, 0, 129, 906
+"c:\Users\Manjeet Singh\Desktop\The Bhartiya Kishan\vite.config.js", "JavaScript", 5, 0, 0, 0, 0, 0, 2, 7
+"Total", "-", 312, 778, 1848, 45, 550, 0, 221, 3754
